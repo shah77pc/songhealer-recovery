@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+outputs/
+models/
