@@ -1,8 +1,6 @@
 # SongHealer Recovery
 
-A reconstructed command line audio remix pipeline. It accepts four pre-separated WAV stems, applies an envelope-following gate to the drum and bass stems, raises or lowers the backing, and writes a peak-limited 24-bit WAV. It can also call Demucs to separate a whole song first.
-
-This command-line implementation reconstructs SongHealer's audio remix path. The gate and Demucs runner follow surviving pipeline excerpts; the remix, CLI, and peak normalization were rebuilt around them.
+SongHealer Recovery is a command-line audio remix tool. It accepts four separate WAV tracks, applies an envelope-following gate to drums and bass, adjusts the backing level, and writes a 24-bit WAV with peak scaling. For a whole song, it can run Demucs separation first.
 
 ## Pipeline
 
